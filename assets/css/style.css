@@ -1,0 +1,50 @@
+:root {
+  --forest-900:#173c2a;
+  --forest-700:#286343;
+  --forest-500:#4e875f;
+  --forest-100:#e7f1ea;
+  --surface:#f6f8f5;
+}
+body { background:var(--surface); color:#243128; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+.app-shell { display:flex; min-height:100vh; }
+.sidebar { width:245px; background:var(--forest-900); color:#fff; padding:1.25rem; position:fixed; inset:0 auto 0 0; display:flex; flex-direction:column; z-index:1040; }
+.sidebar .brand { color:#fff; text-decoration:none; font-weight:700; font-size:1.15rem; display:flex; gap:.65rem; align-items:center; padding:.5rem .4rem 1.5rem; }
+.sidebar .nav-link { color:#cfe0d5; border-radius:.55rem; padding:.72rem .85rem; margin:.15rem 0; }
+.sidebar .nav-link i { width:1.55rem; }
+.sidebar .nav-link:hover,.sidebar .nav-link.active { background:rgba(255,255,255,.12); color:#fff; }
+.logout-link { margin-top:auto; }
+.main-panel { margin-left:245px; width:calc(100% - 245px); }
+.topbar { background:#fff; border-bottom:1px solid #e2e7e3; min-height:74px; padding:.8rem 1.5rem; display:flex; align-items:center; justify-content:flex-end; gap:.75rem; }
+.page-content { padding:1.5rem; }
+.page-title { font-weight:700; color:var(--forest-900); margin-bottom:.25rem; }
+.stat-card,.card { border:0; border-radius:.85rem; box-shadow:0 2px 12px rgba(23,60,42,.07); }
+.stat-card { padding:1.15rem; background:#fff; }
+.stat-card .icon { width:42px; height:42px; border-radius:.65rem; background:var(--forest-100); color:var(--forest-700); display:grid; place-items:center; font-size:1.25rem; }
+.stat-card .number { font-size:1.55rem; font-weight:700; color:var(--forest-900); }
+.btn-primary { background:var(--forest-700); border-color:var(--forest-700); }
+.btn-primary:hover { background:var(--forest-900); border-color:var(--forest-900); }
+.table thead th { background:#edf3ef; color:#466151; font-size:.82rem; text-transform:uppercase; letter-spacing:.03em; }
+.badge-status { padding:.45rem .65rem; }
+.overdue-row { background:#fff3f3 !important; }
+.empty-state { padding:2.5rem; text-align:center; color:#738078; }
+.form-control:focus,.form-select:focus { border-color:var(--forest-500); box-shadow:0 0 0 .2rem rgba(78,135,95,.16); }
+.login-page { min-height:100vh; display:grid; place-items:center; background:linear-gradient(145deg,#173c2a,#3f7655); }
+.login-card { width:min(92vw,430px); background:#fff; border-radius:1rem; padding:2rem; box-shadow:0 20px 55px rgba(0,0,0,.22); }
+.login-logo { width:70px;height:70px;border-radius:50%;background:var(--forest-100);color:var(--forest-700);display:grid;place-items:center;font-size:2rem;margin:auto; }
+.transaction-layout { align-items:stretch; }
+.transaction-card,.ai-panel { padding:1.35rem; }
+.section-heading { display:flex; align-items:flex-start; gap:.85rem; margin-bottom:1.35rem; }
+.section-icon { width:42px;height:42px;border-radius:.72rem;background:var(--forest-100);color:var(--forest-700);display:grid;place-items:center;font-size:1.25rem;flex:0 0 auto; }
+.ai-panel { background:linear-gradient(160deg,#f7fbf8,#edf6ef); border:1px solid #dbeade; }
+.ai-icon { background:var(--forest-700); color:#fff; }
+.ai-label { color:var(--forest-700); font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.btn-ai { background:var(--forest-900); border-color:var(--forest-900); color:#fff; }
+.btn-ai:hover { background:var(--forest-700); border-color:var(--forest-700); color:#fff; }
+.transaction-items { display:grid; gap:.75rem; }
+.transaction-item { background:#f8faf8; border:1px solid #e2e8e4; border-radius:.7rem; padding:.85rem; }
+.ai-summary { background:#fff; border-left:4px solid var(--forest-500); border-radius:.45rem; padding:.8rem; font-weight:600; }
+.ai-note { color:#65736a; font-size:.83rem; margin:.7rem 0; }
+.ai-results { display:grid; gap:.75rem; }
+.recommendation-card { background:#fff; border:1px solid #dce8df; border-radius:.72rem; padding:.9rem; box-shadow:0 2px 8px rgba(23,60,42,.05); }
+.recommendation-count { background:var(--forest-100); color:var(--forest-700); border-radius:999px; padding:.28rem .65rem; font-size:.78rem; font-weight:700; white-space:nowrap; }
+@media(max-width:991px){ .sidebar{transform:translateX(-100%);transition:.2s}.sidebar.show{transform:translateX(0)}.main-panel{margin-left:0;width:100%} }
